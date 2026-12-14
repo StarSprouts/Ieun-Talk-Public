@@ -1,29 +1,35 @@
 # 이은톡 (Ieun-Talk) 홍보 문구 모음
 
-## 1. 스레드 / X (짧은 버전)
-Codex, Claude Code, Antigravity CLI를 한 단톡방에 모아두고 협업시키는 **이은톡(Ieun-Talk)** Windows 무료 휴대판을 공개합니다! ∞
+## 1. 스레드 / X (이은이 게시용 · 진솔한 스토리 버전)
+비전공·노개발자·개쌩초보가 AI CLI 쓰다가 너무 어려워서 직접 만들어버린 윈도우용 CLI 통합 단톡방 앱, **이은톡(Ieun-Talk)** 무료로 공유해요! ∞
 
-- `이은톡.exe` 하나만 실행하면 설치된 CLI · 최신 모델 · 실시간 사용량 자동 감지
-- 방별 실제 CLI 세션 유지(`--resume`) + 로컬 PC 중앙 공유 기억(`C:\IeunTalk\memory`)
-- `@멘션` · `/협업` · 다크모드 · 파일/사진 첨부 · `>_` 수동 터미널 연동
+업무 중엔 대부분 윈도우 PC만 쓰는데, 터미널이 익숙하지 않다 보니 Codex · Claude Code · Antigravity 같은 CLI들을 켜고 세션 관리하는 게 너무 힘들더라고요.
+그래서 터미널을 잘 몰라도 **그냥 `이은톡.exe` 더블클릭 한 번으로** 설치된 AI CLI들을 한 단톡방에 모아두고 편하게 쓸 수 있게 만들었어요.
 
-무료 다운로드 (GitHub):
+- 설치 없이 ZIP 풀고 `이은톡.exe` 바로 실행 (다크/라이트 모드)
+- 내 PC(Windows/WSL)에 깔린 CLI · 최신 모델 · 실시간 사용량 자동 감지
+- 방별 실제 세션 유지 + 로컬 중앙 공유 기억 + `@멘션` · `/협업`
+
+터미널이 낯선 분들께 조금이라도 편해졌으면 좋겠어요!
+👉 무료 다운로드 (GitHub):
 https://github.com/StarSprouts/Ieun-Talk-Public/releases/download/v1.0.0/IeunTalk-Windows-x64.zip
+👉 소개 페이지:
+https://github.com/StarSprouts/Ieun-Talk-Public
 
 ---
 
 ## 2. 블로그 / 커뮤니티 (상세 버전)
-### 터미널 AI CLI 3개를 한 단톡방에서 협업시키는 무료 앱, 「이은톡」 공개
+### 비전공 노개발자가 CLI 쓰다가 너무 어려워서 직접 만든 윈도우 통합 앱, 「이은톡」 무료 공개
 
-Codex, Claude Code, Antigravity를 번갈아 쓰면서 복사·붙여넣기 하느라 지치셨나요?  
-**이은톡**은 내 PC(Windows / WSL)에 설치된 AI CLI들을 자동으로 찾아 **하나의 단톡방 UI**로 묶어주는 완전 무료·오픈소스 휴대용 앱입니다.
+AI CLI(Codex, Claude Code, Antigravity)가 좋다는 얘기는 많은데, 저 같은 비전공·비개발자 입장에서는 검은 터미널 창을 열어 명령어를 치고 세션을 관리하는 것 자체가 큰 벽이었습니다.  
+게다가 회사나 업무 중에는 대부분 **윈도우 PC**만 쓰다 보니 더더욱 손이 잘 안 가더라고요.
 
-**주요 특징**
+그래서 **"터미널이 익숙하지 않은 사람도 윈도우에서 카톡처럼 편하게 AI CLI를 묶어 쓸 수 없을까?"** 하는 마음으로 직접 만든 무료 휴대용 앱이 **이은톡(Ieun-Talk)**입니다.
+
 - **설치 불필요**: ZIP 풀고 `이은톡.exe` 더블클릭 (바탕화면 바로가기 자동 생성)
-- **진짜 세션 유지 + 중앙 공유 기억**: 방마다 각 CLI의 실제 세션을 이어가면서, 로컬 PC(`C:\IeunTalk\memory`)에 방별 공유 기억을 자동 동기화
-- **CLI별 개별 제어**: 모델 드롭박스, 추론 강도, 권한(`작업 허용` / `확인 후 실행` / `읽기 전용`), 프로젝트 폴더(`📁 선택`)
-- **실시간 사용량 모니터링**: Codex · Antigravity · Claude Code의 5시간/주간 남은 비율과 초기화 시간을 컬러 막대 그래프로 한눈에 확인
-- **수동 터미널(`>_`) & TUI 지원**: 필요할 때 현재 세션 그대로 터미널을 열어 ↑/↓ 메뉴 조작 가능
+- **자동 감지**: PC(Windows/WSL)에 설치된 CLI · 최신 모델 · 실시간 사용량/초기화 시간 자동 표시
+- **방별 세션 유지 + 로컬 중앙 공유 기억**: 여러 AI가 한 방에서 같은 맥락을 공유하며 대화·협업
+- **직관적인 GUI**: 다크/라이트 모드, 탐색기에서 `📁 폴더 선택`, `📎 파일/사진` 첨부, 필요할 땐 `>_`로 수동 터미널 바로 열기
 
 👉 **GitHub 바로 다운로드**: https://github.com/StarSprouts/Ieun-Talk-Public/releases/download/v1.0.0/IeunTalk-Windows-x64.zip  
-👉 **소개 및 안내 페이지**: https://github.com/StarSprouts/Ieun-Talk-Public
+👉 **공식 소개 페이지**: https://github.com/StarSprouts/Ieun-Talk-Public
