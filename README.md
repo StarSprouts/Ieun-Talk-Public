@@ -3,7 +3,9 @@
 > **Codex · Claude Code · Antigravity · Gemini CLI를 하나의 단톡방에서!**  
 > 내 PC에 설치된 AI CLI를 자동 감지하고, **방별 실제 세션 유지 + 로컬 중앙 공유 기억**으로 여러 AI가 함께 협업하는 Windows 무료 휴대용 앱입니다.
 
-![이은톡 홍보 카드](./promo-card.png)
+![이은톡 다크모드](./promo-card-dark.png)
+
+![이은톡 라이트모드](./promo-card-light.png)
 
 ---
 
