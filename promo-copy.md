@@ -11,6 +11,7 @@
 - 방별 실제 세션 유지 + 로컬 중앙 공유 기억 + `@멘션` · `/협업`
 
 터미널이 낯선 분들께 조금이라도 편해졌으면 좋겠어요!
+처음 만든 앱이니 많은 다운로드와 GitHub 별(⭐), 그리고 스하리(좋아요·리포스트)도 꼭 부탁드려요 🙏✨
 👉 무료 다운로드 (GitHub):
 https://github.com/StarSprouts/Ieun-Talk-Public/releases/download/v1.0.0/IeunTalk-Windows-x64.zip
 👉 소개 페이지:
